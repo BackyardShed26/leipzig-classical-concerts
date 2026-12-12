@@ -48,38 +48,6 @@
   "url": "https://www.oper-leipzig.de/en/programm/la-boheme/142"
  },
  {
-  "id": "2026-12-11-thomas-bach-weihnachtsoratorium-cantatas-ivi",
-  "date": "2026-12-11",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:00",
-  "venue": "Thomaskirche",
-  "category": "choral",
-  "title": "Bach: Weihnachtsoratorium (Cantatas I–VI)",
-  "performers": "Thomanerchor Leipzig; Gewandhausorchester; Andreas Reize; Céline Scheen, Marie Henriette Reinhold, Nick Pritchard, Franz Xaver Schlecht",
-  "programme": "Bach Christmas Oratorio, BWV 248",
-  "note": "",
-  "note_de": "",
-  "status": "",
-  "url": "https://www.gewandhausorchester.de/veranstaltung/weihnachtsoratorium-10024/"
- },
- {
-  "id": "2026-12-11-thomas-motette-with-the-thomanerchor",
-  "date": "2026-12-11",
-  "end_date": "2027-03-11",
-  "kind": "run",
-  "time": "Fri 18:00 · Sat 15:00",
-  "venue": "Thomaskirche",
-  "category": "choral",
-  "title": "Motette with the Thomanerchor",
-  "performers": "Thomanerchor Leipzig; Thomaskantor Andreas Reize",
-  "programme": "Weekly motet service; Bach cantata on Saturdays",
-  "note": "Weekly; none during the choir's school holidays or tours – check the church calendar",
-  "note_de": "Wöchentlich; nicht in den Ferien und während Tourneen – bitte Kirchenkalender prüfen",
-  "status": "",
-  "url": "https://www.thomaskirche.org/"
- },
- {
   "id": "2026-12-11-musika-die-csardasfurstin",
   "date": "2026-12-11",
   "end_date": "2027-01-24",
@@ -158,6 +126,22 @@
   "note_de": "",
   "status": "",
   "url": "https://www.gewandhausorchester.de/veranstaltung/weihnachtsoratorium-10027/"
+ },
+ {
+  "id": "2026-12-12-thomas-motette-with-the-thomanerchor",
+  "date": "2026-12-12",
+  "end_date": "2027-03-12",
+  "kind": "run",
+  "time": "Fri 18:00 · Sat 15:00",
+  "venue": "Thomaskirche",
+  "category": "choral",
+  "title": "Motette with the Thomanerchor",
+  "performers": "Thomanerchor Leipzig; Thomaskantor Andreas Reize",
+  "programme": "Weekly motet service; Bach cantata on Saturdays",
+  "note": "Weekly; none during the choir's school holidays or tours – check the church calendar",
+  "note_de": "Wöchentlich; nicht in den Ferien und während Tourneen – bitte Kirchenkalender prüfen",
+  "status": "",
+  "url": "https://www.thomaskirche.org/"
  },
  {
   "id": "2026-12-13-gewand-salonmusik-geschichten-von-weihnachtlich",
@@ -288,22 +272,6 @@
   "url": "https://www.gewandhausorchester.de/veranstaltung/grosses-concert-10035/"
  },
  {
-  "id": "2026-12-18-nikola-bach-weihnachtsoratorium-cantatas-iiii",
-  "date": "2026-12-18",
-  "end_date": null,
-  "kind": "concert",
-  "time": null,
-  "venue": "Nikolaikirche",
-  "category": "choral",
-  "title": "Bach: Weihnachtsoratorium (Cantatas I–III)",
-  "performers": "",
-  "programme": "Bach Christmas Oratorio, BWV 248, I–III",
-  "note": "Also 19 Dec",
-  "note_de": "Auch am 19.12.",
-  "status": "",
-  "url": "https://www.mvp.de/leipzig/veranstaltungen/johann-sebastian-bach-weihnachtsoratorium-bwv-248-kantaten-i-iii/"
- },
- {
   "id": "2026-12-18-oper-l-die-zauberflote",
   "date": "2026-12-18",
   "end_date": "2027-01-22",
@@ -318,6 +286,22 @@
   "note_de": "18.12., 17. & 22.1.",
   "status": "",
   "url": "https://www.oper-leipzig.de/en/programm/die-zauberflote/680"
+ },
+ {
+  "id": "2026-12-18-nikola-bach-weihnachtsoratorium-cantatas-iiii",
+  "date": "2026-12-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": null,
+  "venue": "Nikolaikirche",
+  "category": "choral",
+  "title": "Bach: Weihnachtsoratorium (Cantatas I–III)",
+  "performers": "",
+  "programme": "Bach Christmas Oratorio, BWV 248, I–III",
+  "note": "Also 19 Dec",
+  "note_de": "Auch am 19.12.",
+  "status": "",
+  "url": "https://www.mvp.de/leipzig/veranstaltungen/johann-sebastian-bach-weihnachtsoratorium-bwv-248-kantaten-i-iii/"
  },
  {
   "id": "2026-12-19-gewand-orgelstunde-zum-4-advent",
@@ -1744,6 +1728,38 @@
   "url": "https://www.gewandhausorchester.de/veranstaltung/orgelstunde-10090/"
  },
  {
+  "id": "2027-03-07-gewand-klavierabend-pietro-massa",
+  "date": "2027-03-07",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "Gewandhaus – Mendelssohn-Saal",
+  "category": "chamber",
+  "title": "Klavierabend: Pietro Massa",
+  "performers": "Pietro Massa (piano)",
+  "programme": "Beethoven Piano Sonatas op. 109 and op. 110; Chopin Ballades Nos. 1–4",
+  "note": "\"Chopin Plus\" series (external promoter)",
+  "note_de": "Reihe „Chopin Plus\" (Gastveranstalter)",
+  "status": "",
+  "url": "https://www.gewandhausorchester.de/veranstaltung/klavierabend-10380/"
+ },
+ {
+  "id": "2027-03-10-gewand-musica-nova",
+  "date": "2027-03-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Gewandhaus – Mendelssohn-Saal",
+  "category": "chamber",
+  "title": "musica nova",
+  "performers": "Ensemble Avantgarde; Steffen Schleiermacher (piano, conductor, host); Julia Sophie Wagner (soprano); Andreas Seidel (violin)",
+  "programme": "Works by Nadia and Lili Boulanger, Roy Harris, Philip Glass, Elliott Carter, Serocki, Stravinsky, Copland, Bacewicz, Virgil Thomson",
+  "note": "",
+  "note_de": "",
+  "status": "",
+  "url": "https://www.gewandhausorchester.de/veranstaltung/musica-nova-10091/"
+ },
+ {
   "id": "2027-03-11-gewand-gewandhausorchester-elim-chan",
   "date": "2027-03-11",
   "end_date": null,
@@ -1758,5 +1774,21 @@
   "note_de": "Wiederholung am 12.3. · Einführung 18:45 Uhr",
   "status": "",
   "url": "https://www.gewandhausorchester.de/veranstaltung/grosses-concert-10092/"
+ },
+ {
+  "id": "2027-03-12-gewand-gewandhausorchester-elim-chan",
+  "date": "2027-03-12",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Gewandhaus – Großer Saal",
+  "category": "orchestral",
+  "title": "Gewandhausorchester & Elim Chan",
+  "performers": "Gewandhausorchester; Elim Chan; Frank Peter Zimmermann (violin)",
+  "programme": "Ravel Le tombeau de Couperin; Hindemith Violin Concerto; Stravinsky Petrushka (1947)",
+  "note": "Pre-concert talk 18:45",
+  "note_de": "Einführung 18:45 Uhr",
+  "status": "",
+  "url": "https://www.gewandhausorchester.de/en/event/grosses-concert-10093/"
  }
 ]
