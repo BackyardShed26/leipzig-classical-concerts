@@ -48,22 +48,6 @@
   "url": "https://www.oper-leipzig.de/en/programm/die-csardasfurstin/54"
  },
  {
-  "id": "2026-12-14-thomas-motette-with-the-thomanerchor",
-  "date": "2026-12-14",
-  "end_date": "2027-03-14",
-  "kind": "run",
-  "time": "Fri 18:00 · Sat 15:00",
-  "venue": "Thomaskirche",
-  "category": "choral",
-  "title": "Motette with the Thomanerchor",
-  "performers": "Thomanerchor Leipzig; Thomaskantor Andreas Reize",
-  "programme": "Weekly motet service; Bach cantata on Saturdays",
-  "note": "Weekly; none during the choir's school holidays or tours – check the church calendar",
-  "note_de": "Wöchentlich; nicht in den Ferien und während Tourneen – bitte Kirchenkalender prüfen",
-  "status": "",
-  "url": "https://www.thomaskirche.org/"
- },
- {
   "id": "2026-12-15-nikola-wiener-sangerknaben-weihnachtskonzert",
   "date": "2026-12-15",
   "end_date": null,
@@ -78,6 +62,22 @@
   "note_de": "",
   "status": "",
   "url": "https://www.mvp.de/leipzig/veranstaltungen/wiener-saengerknaben-weihnachtskonzert-nikolaikirche-leipzig/"
+ },
+ {
+  "id": "2026-12-15-thomas-motette-with-the-thomanerchor",
+  "date": "2026-12-15",
+  "end_date": "2027-03-15",
+  "kind": "run",
+  "time": "Fri 18:00 · Sat 15:00",
+  "venue": "Thomaskirche",
+  "category": "choral",
+  "title": "Motette with the Thomanerchor",
+  "performers": "Thomanerchor Leipzig; Thomaskantor Andreas Reize",
+  "programme": "Weekly motet service; Bach cantata on Saturdays",
+  "note": "Weekly; none during the choir's school holidays or tours – check the church calendar",
+  "note_de": "Wöchentlich; nicht in den Ferien und während Tourneen – bitte Kirchenkalender prüfen",
+  "status": "",
+  "url": "https://www.thomaskirche.org/"
  },
  {
   "id": "2026-12-15-oper-l-figaros-hochzeit-new-production",
@@ -144,6 +144,22 @@
   "url": "https://www.oper-leipzig.de/en/programm/la-traviata/293"
  },
  {
+  "id": "2026-12-18-nikola-bach-weihnachtsoratorium-cantatas-iiii",
+  "date": "2026-12-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Nikolaikirche",
+  "category": "choral",
+  "title": "Bach: Weihnachtsoratorium (Cantatas I–III)",
+  "performers": "",
+  "programme": "Bach Christmas Oratorio, BWV 248, I–III",
+  "note": "Also 19 Dec",
+  "note_de": "Auch am 19.12.",
+  "status": "",
+  "url": "https://www.mvp.de/leipzig/veranstaltungen/johann-sebastian-bach-weihnachtsoratorium-bwv-248-kantaten-i-iii/"
+ },
+ {
   "id": "2026-12-18-gewand-rudolf-buchbinder-at-80",
   "date": "2026-12-18",
   "end_date": null,
@@ -176,22 +192,6 @@
   "url": "https://www.oper-leipzig.de/en/programm/die-zauberflote/680"
  },
  {
-  "id": "2026-12-18-nikola-bach-weihnachtsoratorium-cantatas-iiii",
-  "date": "2026-12-18",
-  "end_date": null,
-  "kind": "concert",
-  "time": null,
-  "venue": "Nikolaikirche",
-  "category": "choral",
-  "title": "Bach: Weihnachtsoratorium (Cantatas I–III)",
-  "performers": "",
-  "programme": "Bach Christmas Oratorio, BWV 248, I–III",
-  "note": "Also 19 Dec",
-  "note_de": "Auch am 19.12.",
-  "status": "",
-  "url": "https://www.mvp.de/leipzig/veranstaltungen/johann-sebastian-bach-weihnachtsoratorium-bwv-248-kantaten-i-iii/"
- },
- {
   "id": "2026-12-19-gewand-orgelstunde-zum-4-advent",
   "date": "2026-12-19",
   "end_date": null,
@@ -206,6 +206,22 @@
   "note_de": "Orgelkonzert",
   "status": "",
   "url": "https://www.gewandhausorchester.de/veranstaltung/orgelstunde-zum-4-advent-10036/"
+ },
+ {
+  "id": "2026-12-19-nikola-bach-weihnachtsoratorium-cantatas-iiii",
+  "date": "2026-12-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "17:00",
+  "venue": "Nikolaikirche",
+  "category": "choral",
+  "title": "Bach: Weihnachtsoratorium (Cantatas I–III)",
+  "performers": "",
+  "programme": "Bach Christmas Oratorio, BWV 248, I–III",
+  "note": "",
+  "note_de": "",
+  "status": "",
+  "url": "https://www.mvp.de/leipzig/veranstaltungen/johann-sebastian-bach-weihnachtsoratorium-bwv-248-kantaten-i-iii/"
  },
  {
   "id": "2026-12-19-peters-traditionelles-weihnachtsliedersingen",
@@ -238,22 +254,6 @@
   "note_de": "",
   "status": "",
   "url": "https://www.gewandhausorchester.de/veranstaltung/alte-musik-10037/"
- },
- {
-  "id": "2026-12-19-nikola-bach-weihnachtsoratorium-cantatas-iiii",
-  "date": "2026-12-19",
-  "end_date": null,
-  "kind": "concert",
-  "time": null,
-  "venue": "Nikolaikirche",
-  "category": "choral",
-  "title": "Bach: Weihnachtsoratorium (Cantatas I–III)",
-  "performers": "",
-  "programme": "Bach Christmas Oratorio, BWV 248, I–III",
-  "note": "",
-  "note_de": "",
-  "status": "",
-  "url": "https://www.mvp.de/leipzig/veranstaltungen/johann-sebastian-bach-weihnachtsoratorium-bwv-248-kantaten-i-iii/"
  },
  {
   "id": "2026-12-20-mendel-generation-m-kurt-masur-akademie",
