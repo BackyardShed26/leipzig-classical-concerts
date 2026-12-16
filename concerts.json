@@ -48,38 +48,6 @@
   "url": "https://www.oper-leipzig.de/en/programm/die-csardasfurstin/54"
  },
  {
-  "id": "2026-12-15-nikola-wiener-sangerknaben-weihnachtskonzert",
-  "date": "2026-12-15",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Nikolaikirche",
-  "category": "choral",
-  "title": "Wiener Sängerknaben: Weihnachtskonzert",
-  "performers": "Vienna Boys Choir",
-  "programme": "Christmas programme",
-  "note": "",
-  "note_de": "",
-  "status": "",
-  "url": "https://www.mvp.de/leipzig/veranstaltungen/wiener-saengerknaben-weihnachtskonzert-nikolaikirche-leipzig/"
- },
- {
-  "id": "2026-12-15-thomas-motette-with-the-thomanerchor",
-  "date": "2026-12-15",
-  "end_date": "2027-03-15",
-  "kind": "run",
-  "time": "Fri 18:00 · Sat 15:00",
-  "venue": "Thomaskirche",
-  "category": "choral",
-  "title": "Motette with the Thomanerchor",
-  "performers": "Thomanerchor Leipzig; Thomaskantor Andreas Reize",
-  "programme": "Weekly motet service; Bach cantata on Saturdays",
-  "note": "Weekly; none during the choir's school holidays or tours – check the church calendar",
-  "note_de": "Wöchentlich; nicht in den Ferien und während Tourneen – bitte Kirchenkalender prüfen",
-  "status": "",
-  "url": "https://www.thomaskirche.org/"
- },
- {
   "id": "2026-12-15-oper-l-figaros-hochzeit-new-production",
   "date": "2026-12-15",
   "end_date": "2027-01-24",
@@ -94,6 +62,22 @@
   "note_de": "15.12., 10. & 24.1.",
   "status": "",
   "url": "https://www.oper-leipzig.de/en/programm/figaros-hochzeit/812"
+ },
+ {
+  "id": "2026-12-16-thomas-motette-with-the-thomanerchor",
+  "date": "2026-12-16",
+  "end_date": "2027-03-16",
+  "kind": "run",
+  "time": "Fri 18:00 · Sat 15:00",
+  "venue": "Thomaskirche",
+  "category": "choral",
+  "title": "Motette with the Thomanerchor",
+  "performers": "Thomanerchor Leipzig; Thomaskantor Andreas Reize",
+  "programme": "Weekly motet service; Bach cantata on Saturdays",
+  "note": "Weekly; none during the choir's school holidays or tours – check the church calendar",
+  "note_de": "Wöchentlich; nicht in den Ferien und während Tourneen – bitte Kirchenkalender prüfen",
+  "status": "",
+  "url": "https://www.thomaskirche.org/"
  },
  {
   "id": "2026-12-17-gewand-rudolf-buchbinder-at-80",
@@ -538,8 +522,8 @@
   "title": "Festkonzert zu Silvester",
   "performers": "",
   "programme": "",
-  "note": "Second concert at 11:15",
-  "note_de": "Zweites Konzert um 11:15",
+  "note": "Second concert at 11:15 (tickets available)",
+  "note_de": "Zweites Konzert um 11:15 (Karten verfügbar)",
   "status": "sold_out",
   "url": "https://www.mendelssohn-stiftung.de/en/konzerte/1049"
  },
