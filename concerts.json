@@ -64,22 +64,6 @@
   "url": "https://www.oper-leipzig.de/en/programm/figaros-hochzeit/812"
  },
  {
-  "id": "2026-12-16-thomas-motette-with-the-thomanerchor",
-  "date": "2026-12-16",
-  "end_date": "2027-03-16",
-  "kind": "run",
-  "time": "Fri 18:00 · Sat 15:00",
-  "venue": "Thomaskirche",
-  "category": "choral",
-  "title": "Motette with the Thomanerchor",
-  "performers": "Thomanerchor Leipzig; Thomaskantor Andreas Reize",
-  "programme": "Weekly motet service; Bach cantata on Saturdays",
-  "note": "Weekly; none during the choir's school holidays or tours – check the church calendar",
-  "note_de": "Wöchentlich; nicht in den Ferien und während Tourneen – bitte Kirchenkalender prüfen",
-  "status": "",
-  "url": "https://www.thomaskirche.org/"
- },
- {
   "id": "2026-12-17-gewand-rudolf-buchbinder-at-80",
   "date": "2026-12-17",
   "end_date": null,
@@ -110,6 +94,22 @@
   "note_de": "Benefizkonzert zugunsten von UNICEF",
   "status": "",
   "url": "https://www.mvp.de/leipzig/veranstaltungen/in-nativitate-domini-benefizkonzert-zugunsten-von-unicef/"
+ },
+ {
+  "id": "2026-12-17-thomas-motette-with-the-thomanerchor",
+  "date": "2026-12-17",
+  "end_date": "2027-03-17",
+  "kind": "run",
+  "time": "Fri 18:00 · Sat 15:00",
+  "venue": "Thomaskirche",
+  "category": "choral",
+  "title": "Motette with the Thomanerchor",
+  "performers": "Thomanerchor Leipzig; Thomaskantor Andreas Reize",
+  "programme": "Weekly motet service; Bach cantata on Saturdays",
+  "note": "Weekly; none during the choir's school holidays or tours – check the church calendar",
+  "note_de": "Wöchentlich; nicht in den Ferien und während Tourneen – bitte Kirchenkalender prüfen",
+  "status": "",
+  "url": "https://www.thomaskirche.org/"
  },
  {
   "id": "2026-12-17-oper-l-la-traviata",
@@ -334,6 +334,22 @@
   "note_de": "",
   "status": "sold_out",
   "url": "https://www.mvp.de/leipzig/veranstaltungen/weihnachtsliederabend-des-thomanerchor-leipzig/"
+ },
+ {
+  "id": "2026-12-22-reformierte-calmus-christmas-oratorio",
+  "date": "2026-12-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Evangelisch Reformierte Kirche",
+  "category": "choral",
+  "title": "Christmas Oratorio – Weihnacht a cappella",
+  "performers": "Calmus Ensemble",
+  "programme": "Chorales from Bach's Christmas Oratorio in a cappella arrangements; Bob Chilcott: Christmas Oratorio; works by Rheinberger, Saint-Saëns, Banter and others",
+  "note": "",
+  "note_de": "",
+  "status": "",
+  "url": "https://www.mvp.de/leipzig/veranstaltungen/christmas-oratorio-weihnacht-a-cappella-leipzig/"
  },
  {
   "id": "2026-12-24-gewand-eine-weihnachtsgeschichte",
